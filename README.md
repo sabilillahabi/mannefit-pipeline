@@ -24,6 +24,7 @@ Content is fashion entertainment first: music-driven outfit changes, dance where
 
 - [CREATIVE_DIRECTION.md](CREATIVE_DIRECTION.md): visual and editorial standards.
 - [CHARACTER_BIBLE.md](CHARACTER_BIBLE.md): roster, studio briefs and asset readiness.
+- [PERFORMANCE_ASSET_VALIDATION.md](PERFORMANCE_ASSET_VALIDATION.md): performance direction, individual reference requirements, studio master criteria and controlled scale test.
 - [PRODUCTION_WORKFLOW.md](PRODUCTION_WORKFLOW.md): intake, workflow, QC and implementation milestones.
 - [templates/publish.md](templates/publish.md): per-output publishing package.
 
