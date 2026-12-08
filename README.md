@@ -22,6 +22,10 @@ Content is fashion entertainment first: music-driven outfit changes, dance where
 
 ## Documentation
 
+- [SKILL.md](SKILL.md): agent operating guide (activation required).
+- [RULES.md](RULES.md): mandatory production and release rules.
+- [IMPLEMENTATION_PLAN.md](IMPLEMENTATION_PLAN.md): proposed pilot-first development and acceptance gates.
+- [templates/intake.md](templates/intake.md): founder input validation and brief approval.
 - [CREATIVE_DIRECTION.md](CREATIVE_DIRECTION.md): visual and editorial standards.
 - [CHARACTER_BIBLE.md](CHARACTER_BIBLE.md): roster, studio briefs and asset readiness.
 - [PERFORMANCE_ASSET_VALIDATION.md](PERFORMANCE_ASSET_VALIDATION.md): performance direction, individual reference requirements, studio master criteria and controlled scale test.
